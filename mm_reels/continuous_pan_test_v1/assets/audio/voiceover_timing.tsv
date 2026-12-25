@@ -1,0 +1,10 @@
+kind	start	end	text
+speech	0.00	0.74	
+speech	0.92	1.92	
+speech	2.40	4.84	
+speech	5.28	6.85	
+speech	7.34	9.99	
+pause	0.74	0.92	
+pause	1.92	2.40	
+pause	4.84	5.28	
+pause	6.85	7.34	

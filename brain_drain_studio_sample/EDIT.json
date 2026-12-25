@@ -1,0 +1,253 @@
+{
+  "style": "documentary",
+  "aspect": "9:16",
+  "fps": 24,
+  "captions": "auto",
+  "scenes": [
+    {
+      "at": "@01",
+      "bg": "grid",
+      "layout": "strip_hero",
+      "camera": "push_in",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "ফোকাস ট্র্যাপ // প্রতিদিনকার অভ্যাস"
+        },
+        {
+          "type": "title",
+          "text": "ফোন *উল্টো* করে রাখো?",
+          "sub": "সাইলেন্ট থাকলেও ক্ষতি হচ্ছে...",
+          "box": "strip",
+          "at": "@01"
+        },
+        {
+          "type": "asset",
+          "name": "P1_phone_facedown",
+          "slot": "center",
+          "at": "@01",
+          "halftone": "spot",
+          "spot": "accent3",
+          "ground": true
+        },
+        {
+          "type": "note",
+          "text": "টেবিলের ওপর",
+          "slot": "l1",
+          "at": "@02"
+        },
+        {
+          "type": "note",
+          "text": "সাইলেন্ট = নিরাপদ নয়",
+          "slot": "r1",
+          "at": "@02"
+        }
+      ]
+    },
+    {
+      "at": "@03",
+      "bg": "white",
+      "layout": "numeral_collage",
+      "camera": "push_in",
+      "transition": "wipe",
+      "accent2": "#F5BC3B",
+      "items": [
+        {
+          "type": "bigtext",
+          "text": "-IQ",
+          "slot": "back",
+          "color": "accent2",
+          "at": "@03"
+        },
+        {
+          "type": "asset",
+          "name": "P3_brain_3d",
+          "slot": "center",
+          "at": "@03",
+          "halftone": "bw",
+          "ground": true
+        },
+        {
+          "type": "note",
+          "text": "ফোকাস কমছে",
+          "slot": "l1",
+          "at": "@03"
+        },
+        {
+          "type": "note",
+          "text": "ব্রেইন ড্রেন",
+          "slot": "r1",
+          "at": "@03"
+        }
+      ]
+    },
+    {
+      "at": "@04",
+      "bg": "paper",
+      "layout": "wide_cutout",
+      "camera": "drift",
+      "transition": "wipe",
+      "accent": "#E84A27",
+      "items": [
+        {
+          "type": "title",
+          "text": "ইউনিভার্সিটি অব *টেক্সাস* ২০১৭",
+          "sub": "ব্রেইন ড্রেন গবেষণা",
+          "box": "strip",
+          "at": "@04"
+        },
+        {
+          "type": "asset",
+          "name": "P2_notebook_pen",
+          "slot": "center",
+          "at": "@04",
+          "ground": true
+        }
+      ]
+    },
+    {
+      "at": "@05",
+      "bg": "grid",
+      "layout": "chart_grid",
+      "transition": "wipe",
+      "items": [
+        {
+          "type": "kicker",
+          "text": "গবেষণার তথ্য // ২০১৭"
+        },
+        {
+          "type": "title",
+          "text": "মস্তিষ্কের *কার্যক্ষমতা*",
+          "box": "plain",
+          "sub": "ফোন কোথায় থাকলে কতটা ফোকাস থাকে",
+          "lines": 2
+        },
+        {
+          "type": "chart",
+          "slot": "band",
+          "color": "accent3",
+          "suffix": "%",
+          "rows": [
+            {
+              "label": "ডেস্কে থাকলে",
+              "value": 62,
+              "at": "@05"
+            },
+            {
+              "label": "পকেটে থাকলে",
+              "value": 74,
+              "at": "@05"
+            },
+            {
+              "label": "অন্য ঘরে থাকলে",
+              "value": 95,
+              "at": "@06"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "at": "@07",
+      "bg": "paper",
+      "layout": "desk_collage",
+      "camera": "drift",
+      "transition": "wipe",
+      "items": [
+        {
+          "type": "title",
+          "text": "লুকানো *মানসিক* খরচ",
+          "box": "strip",
+          "at": "@07"
+        },
+        {
+          "type": "block",
+          "shape": "circle",
+          "color": "accent2",
+          "slot": "back",
+          "at": "@07"
+        },
+        {
+          "type": "asset",
+          "name": "P4_battery_full",
+          "slot": "a",
+          "at": "@07",
+          "frame": "torn"
+        },
+        {
+          "type": "asset",
+          "name": "P3_brain_3d",
+          "slot": "b",
+          "at": "@07"
+        },
+        {
+          "type": "asset",
+          "name": "P4b_battery_low",
+          "slot": "c",
+          "at": "@08",
+          "frame": "torn"
+        },
+        {
+          "type": "arrow",
+          "from": "a",
+          "to": "b",
+          "at": "@07",
+          "color": "ink"
+        },
+        {
+          "type": "arrow",
+          "from": "b",
+          "to": "c",
+          "at": "@08",
+          "color": "accent",
+          "bend": -0.25
+        }
+      ]
+    },
+    {
+      "at": "@09",
+      "bg": "white",
+      "layout": "desk_collage",
+      "camera": "push_in",
+      "transition": "wipe",
+      "accent": "#2E7D32",
+      "items": [
+        {
+          "type": "title",
+          "text": "সমাধান: *পাশের ঘরে* রাখো",
+          "sub": "চোখের আড়ালে = আসল ফোকাস",
+          "box": "strip",
+          "at": "@09"
+        },
+        {
+          "type": "block",
+          "shape": "circle",
+          "color": "accent2",
+          "slot": "back",
+          "at": "@09"
+        },
+        {
+          "type": "asset",
+          "name": "P6_hand_phone_away",
+          "slot": "a",
+          "at": "@09",
+          "frame": "torn"
+        },
+        {
+          "type": "asset",
+          "name": "P7_closed_door",
+          "slot": "b",
+          "at": "@10",
+          "ground": true
+        },
+        {
+          "type": "arrow",
+          "from": "a",
+          "to": "b",
+          "at": "@10",
+          "color": "accent"
+        }
+      ]
+    }
+  ]
+}
